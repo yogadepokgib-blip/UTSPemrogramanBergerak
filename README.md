@@ -80,5 +80,6 @@ app/src/main/java/com/example/lemaribukudigital/
 ```
 
 ## Screenshot
-
-*(Daftar, Detail, Form, Empty state, Mode ringkas — tambahkan screenshot saat demo)*
+![layar1.jpg](images/layar1.jpg)
+![layar2.jpg](images/layar2.jpg)
+![layar3.jpg](images/layar3.jpg)
